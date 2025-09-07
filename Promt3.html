@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Autocuidado Hoy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <style>
+    body {
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .app-container {
+      background: white;
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      text-align: center;
+      max-width: 500px;
+      width: 90%;
+    }
+    .btn-custom {
+      background: #ff6f61;
+      color: white;
+      font-weight: bold;
+      border-radius: 30px;
+      padding: 12px 25px;
+      transition: transform 0.2s ease;
+    }
+    .btn-custom:hover {
+      transform: scale(1.05);
+    }
+    .message-box {
+      margin-top: 20px;
+      padding: 20px;
+      border-radius: 15px;
+      background: #fef3c7;
+      color: #92400e;
+      font-size: 1.2rem;
+      font-weight: 500;
+      min-height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .icon {
+      font-size: 2rem;
+      margin-right: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="app-container animate__animated animate__fadeIn">
+    <h2 class="mb-4">✨ Tu momento de autocuidado ✨</h2>
+    <button id="btnMessage" class="btn btn-custom">¿Qué necesito hoy?</button>
+    <div id="message" class="message-box mt-4 animate__animated"></div>
+  </div>
+
+  <script>
+    const messages = [
+      "🌿 Respira profundo y agradece este instante.",
+      "☀️ Da un paseo corto y deja que el sol acaricie tu piel.",
+      "💧 Bebe un vaso de agua lentamente, disfrutando cada sorbo.",
+      "📖 Lee unas páginas de un libro que te inspire.",
+      "🎶 Escucha tu canción favorita y muévete con ella.",
+      "🤗 Abraza a alguien o abrázate a ti mismo.",
+      "🧘‍♀️ Cierra los ojos y medita un
